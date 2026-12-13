@@ -14,9 +14,9 @@ I'm a **WordPress Developer** specialising in building custom themes and plugins
 ![CSS3](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 
-I work with key WordPress plugins including `ACF`, `WooCommerce`, `LiteSpeed Cache` and `RankMath`.
+I work with key WordPress plugins including `ACF Pro`, `WooCommerce`, `LiteSpeed Cache` and `Yoast SEO`.
 
-I also have a strong front-end foundation and enjoy working with modern tools such as `React` and `Tailwind CSS`, and designing interfaces in `Figma`.
+I also have a strong full-stack foundation and enjoy working with modern tools such as `React` and `Tailwind CSS`, and designing interfaces in `Figma`.
 
 ### 📊 Stats
 [![Total contributions card](https://streak-stats.demolab.com?user=jamiewilliamsxyz&theme=dark&hide_border=true&border_radius=4&card_width=300&card_height=170&hide_current_streak=true&hide_longest_streak=true)](https://git.io/streak-stats)
